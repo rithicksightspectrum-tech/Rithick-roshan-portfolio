@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09152d">
+<meta name="description" content="Rithick Roshan R — Senior IT Recruiter and Team Lead. Talent acquisition, IT staffing, C2H, contract and permanent hiring.">
+<title>Rithick Roshan R | Talent Acquisition</title>
+<style>
+:root{--navy:#09152d;--navy2:#102448;--gold:#d9ad55;--gold2:#f0d18a;--ink:#18243a;--muted:#66738a;--paper:#f7f8fb;--white:#fff;--line:#e8ebf1;--teal:#27b7a2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(9,21,45,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.09)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;color:#fff}.brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--gold)}
+nav{display:flex;gap:28px;align-items:center;font-size:13px;color:#d8dfeb}nav a:hover{color:var(--gold2)}.nav-cta{border:1px solid var(--gold);color:var(--gold2);padding:9px 15px;border-radius:99px}
+.menu{display:none;background:none;border:1px solid #43506a;color:white;border-radius:8px;padding:8px 11px}
+.hero{background:radial-gradient(ellipse at 82% 30%,#1d3762 0,transparent 38%),linear-gradient(120deg,#09152d,#102448);color:white;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(217,173,85,.22);border-radius:50%;right:-130px;bottom:-270px;box-shadow:0 0 0 35px rgba(217,173,85,.035),0 0 0 75px rgba(217,173,85,.025)}
+.hero-inner{padding:100px 0 92px;display:grid;grid-template-columns:1.5fr .8fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--gold2);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 15px}.hero h1 em{font-style:normal;color:var(--gold2)}.role{font-size:18px;color:#d7e0ef;font-weight:600}.hero p{color:#bdc9dc;max-width:650px;font-size:16px;margin:24px 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;font-weight:750;font-size:13px;transition:.2s}.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17223a;box-shadow:0 8px 24px #0003}.btn-outline{border:1px solid #73819a;color:#fff}.btn:hover{transform:translateY(-2px)}
+.hero-card{border:1px solid rgba(240,209,138,.3);background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border-radius:20px;padding:30px;box-shadow:0 25px 60px #0003}
+.monogram{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f0d18a,#bd8734);color:#10203d;font-size:26px;font-weight:900;box-shadow:0 0 0 7px #ffffff12;margin-bottom:22px}.hero-card small{color:var(--gold2);text-transform:uppercase;letter-spacing:.16em;font-weight:800}.hero-card h3{font-size:21px;margin:8px 0}.hero-card p{font-size:13px;margin:0;color:#c5d0e1}.hero-card .rule{height:1px;background:#ffffff25;margin:22px 0}.quick{display:flex;justify-content:space-between;color:#dce4f1;font-size:12px}.quick strong{color:var(--gold2);font-size:17px;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:3}.stat{background:white;border:1px solid var(--line);border-radius:13px;padding:22px 20px;box-shadow:0 12px 35px #1024480d}.stat strong{display:block;font-size:28px;line-height:1.2;color:var(--navy);letter-spacing:-.04em}.stat span{font-size:12px;color:var(--muted)}
+section{padding:88px 0}.section-head{max-width:650px;margin-bottom:36px}.kicker{color:#a7792c;text-transform:uppercase;letter-spacing:.2em;font-weight:850;font-size:11px}.section-head h2{font-size:clamp(29px,4vw,42px);letter-spacing:-.035em;line-height:1.15;margin:10px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:start}.about-copy p{color:#58657b;margin-top:0}.quote{background:var(--navy);color:#fff;padding:28px;border-radius:16px;border-left:4px solid var(--gold)}.quote p{font-size:17px;margin:0 0 12px}.quote span{font-size:11px;color:var(--gold2);text-transform:uppercase;letter-spacing:.15em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:25px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 35px #10244810}.card-icon{width:42px;height:42px;border-radius:12px;background:#fbf3e4;color:#9b7029;display:grid;place-items:center;font-size:19px;margin-bottom:18px}.card h3{margin:0 0 8px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}
+.dark-section{background:var(--navy);color:white}.dark-section .section-head h2{color:white}.dark-section .section-head p{color:#b7c3d5}
+.timeline{border-left:1px solid #4a5b78;margin-left:9px;padding-left:30px;display:grid;gap:28px}.job{position:relative}.job:before{content:"";position:absolute;left:-37px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #d9ad5522}.job-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.job h3{font-size:19px;margin:0}.job .company{color:var(--gold2);font-weight:700;font-size:14px}.job time{font-size:12px;color:#aebbd0}.job ul{padding-left:19px;color:#c7d1e0;font-size:14px;margin:13px 0 0}.job li{margin:6px 0}.client-line{font-size:12px;color:#c7d1e0;margin-top:12px}.client-line strong{color:var(--gold2);letter-spacing:.1em;font-size:10px;margin-right:8px}
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:13px;font-weight:700;color:#34435c}.skill:before{content:"◆";color:var(--gold);font-size:9px;margin-right:9px}
+.clients{display:flex;flex-wrap:wrap;gap:10px}.pill{border:1px solid #dfe4ec;background:white;color:#45536b;padding:10px 14px;border-radius:99px;font-size:12px;font-weight:700}
+.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:26px}.panel h3{margin:0 0 15px;color:var(--navy)}.panel p,.panel li{color:var(--muted);font-size:13px}.panel ul{padding-left:18px;margin-bottom:0}.award{display:flex;gap:14px;align-items:center}.award-mark{font-size:27px}
+.contact{background:linear-gradient(120deg,#102448,#09152d);color:white;text-align:center}.contact h2{font-size:clamp(30px,4vw,44px);margin:10px 0}.contact p{color:#c1ccdc;max-width:580px;margin:0 auto 26px}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.contact-links a{border:1px solid #586985;padding:11px 15px;border-radius:8px;font-size:13px;color:#f2f5fa}.contact-links a:hover{border-color:var(--gold);color:var(--gold2)}
+footer{background:#061022;color:#8e9bb0;padding:22px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr;padding:70px 0 75px;gap:30px}.hero-card{max-width:440px}.stats{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:min(100% - 30px,1120px)}.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#09152d;padding:20px;flex-direction:column;align-items:flex-start;gap:16px;border-top:1px solid #ffffff20}.nav.open nav{display:flex}.menu{display:block}.nav-cta{display:none}.hero-inner{padding:60px 0}.hero h1{font-size:44px}.stats{gap:9px}.stat{padding:16px}.stat strong{font-size:24px}section{padding:65px 0}.cards{grid-template-columns:1fr}.bottom-grid{grid-template-columns:1fr}.job-top{display:block}.job time{display:block;margin-top:4px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav" id="nav">
+  <a class="brand" href="#home">RR<span>.</span></a>
+  <nav>
+   <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#clients">Clients</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Let's connect ↗</a>
+  <button class="menu" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-inner">
+  <div>
+   <div class="eyebrow">Talent Acquisition • IT Staffing • Team Leadership</div>
+   <h1>Rithick Roshan <em>R</em></h1>
+   <div class="role">Senior IT Recruiter | Team Lead</div>
+   <p>Connecting business goals with the right talent. Experienced in end-to-end recruitment across Contract, C2H and Permanent staffing, with a focus on niche technology hiring, vendor partnerships and recruiter development.</p>
+   <div class="actions">
+    <a class="btn btn-gold" href="#contact">Connect with me ↗</a>
+    <a class="btn btn-outline" href="Rithick_Roshan_Resume.pdf" download>Download resume ↓</a>
+   </div>
+  </div>
+  <aside class="hero-card">
+   <div class="monogram">RR</div>
+   <small>Recruitment professional</small>
+   <h3>People. Potential. Performance.</h3>
+   <p>Building effective talent pipelines and helping teams hire with confidence.</p>
+   <div class="rule"></div>
+   <div class="quick"><div><strong>4.8+</strong>Years' experience*</div><div><strong>Chennai</strong>India</div></div>
+  </aside>
+ </div>
+</section>
+<div class="wrap stats">
+ <div class="stat"><strong>4+</strong><span>Years in IT recruitment</span></div>
+ <div class="stat"><strong>50+</strong><span>IT positions closed</span></div>
+ <div class="stat"><strong>10K+</strong><span>LinkedIn followers</span></div>
+ <div class="stat"><strong>2025</strong><span>Best Employee of the Year</span></div>
+</div>
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>Recruitment with a people-first mindset.</h2><p>End-to-end hiring experience backed by hands-on delivery, team mentoring and collaborative stakeholder management.</p></div>
+  <div class="about-grid">
+   <div class="about-copy">
+    <p>I am an IT recruitment professional with 4+ years of experience across Contract, Contract-to-Hire (C2H) and Permanent staffing. My experience includes sourcing niche technology talent, managing multi-client vendor pipelines and supporting enterprise hiring requirements.</p>
+    <p>Alongside individual recruitment delivery, I have led a three-member recruitment team, mentored freshers and supported recruiters through the full hiring lifecycle — from sourcing and screening to interview coordination, offers and onboarding.</p>
+    <p>I use Boolean and X-Ray search, AI-assisted screening and recruitment platforms to support focused sourcing and efficient candidate evaluation.</p>
+   </div>
+   <div class="quote"><p>“The right hire is more than a filled position — it is the start of stronger teams and better outcomes.”</p><span>Talent acquisition approach</span></div>
+  </div>
+ </div>
+</section>
+<section id="expertise" style="background:#eef1f6">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">What I bring</div><h2>Core expertise</h2><p>Practical recruitment capabilities across hiring models, sourcing channels and stakeholder partnerships.</p></div>
+  <div class="cards">
+   <article class="card"><div class="card-icon">◎</div><h3>End-to-End Recruitment</h3><p>Full-cycle IT and Non-IT recruitment, from requirement understanding and sourcing through screening, scheduling, offer and onboarding.</p></article>
+   <article class="card"><div class="card-icon">⌘</div><h3>Contract & C2H Hiring</h3><p>Contract and Contract-to-Hire staffing, including contract deployment cycles and staffing compliance focus.</p></article>
+   <article class="card"><div class="card-icon">◇</div><h3>Permanent Staffing</h3><p>Permanent hiring across enterprise requirements, with an emphasis on quality profiles and timely closures.</p></article>
+   <article class="card"><div class="card-icon">↗</div><h3>Sourcing Strategy</h3><p>Boolean and X-Ray search, niche talent sourcing and AI-assisted screening across recruitment platforms.</p></article>
+   <article class="card"><div class="card-icon">♧</div><h3>Vendor Management</h3><p>JD distribution, inbound profile validation, shortlisting and coordination across multiple vendor relationships.</p></article>
+   <article class="card"><div class="card-icon">♙</div><h3>Team Leadership</h3><p>Leading a three-member team, setting sourcing focus, reviewing profiles and mentoring freshers.</p></article>
+  </div>
+ </div>
+</section>
+<section class="dark-section" id="experience">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Career journey</div><h2>Experience that moves hiring forward.</h2><p>Recruitment delivery, team collaboration and client-focused staffing experience.</p></div>
+  <div class="timeline">
+   <article class="job">
+    <div class="job-top"><div><h3>Senior IT Recruiter & Team Lead</h3><div class="company">SightSpectrum</div></div><time>Jan 2026 – Present</time></div>
+    <ul>
+     <li>Own the full recruitment cycle for Contract and Permanent staffing across enterprise clients.</li>
+     <li>Lead and mentor freshers, driving daily sourcing targets and closure quality.</li>
+     <li>Source niche technology talent through Naukri, LinkedIn, Indeed, Fiverr and Upwork.</li>
+     <li>Coordinate with vendors by sharing JDs, validating and shortlisting profiles.</li>
+     <li>Upload and track candidates on RippleHire, ProcureWise and iSupplier Portal.</li>
+     <li>Handle contract deployment cycles with a focus on staffing compliance.</li>
+    </ul>
+    <div class="client-line"><strong>CLIENTS</strong> LTIMindtree · Tech Mahindra · Virtusa · Cybage · QIC · Expleo · Kanini Infotech</div>
+   </article>
+   <article class="job">
+    <div class="job-top"><div><h3>Senior Recruitment Specialist</h3><div class="company">Agno Talents Consulting</div></div><time>Mar 2022 – Dec 2025</time></div>
+    <ul>
+     <li>Managed end-to-end IT and Non-IT recruitment on a full Permanent staffing model.</li>
+     <li>Led a three-member recruitment team on targets, profile review and closures.</li>
+     <li>Ran the full lifecycle: sourcing, screening, scheduling, offer and onboarding.</li>
+     <li>Managed vendor relationships, distributing JDs and screening inbound profiles.</li>
+     <li>Trained freshers and onboarded them into the end-to-end recruitment workflow.</li>
+     <li>Delivered consistent pipelines within client SLA timelines.</li>
+    </ul>
+    <div class="client-line"><strong>PLACED AT</strong> Yash Technologies · Perficient · Kavi Global · Numeracle · Servion · Photon · TVS Next · ClearTouch · Calibrant · VMedia</div>
+   </article>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Tools & capabilities</div><h2>How I work</h2><p>Recruitment platforms and methods used to source, assess and manage candidate pipelines.</p></div>
+  <div class="skill-grid">
+   <div class="skill">Sourcing & Screening</div><div class="skill">Boolean & X-Ray Search</div><div class="skill">AI-Assisted Screening</div><div class="skill">Contract / C2H Hiring</div>
+   <div class="skill">Permanent Staffing</div><div class="skill">Vendor Management</div><div class="skill">Team Handling & Mentoring</div><div class="skill">Fresher Training</div>
+   <div class="skill">ATS & Client Portals</div><div class="skill">Naukri</div><div class="skill">LinkedIn</div><div class="skill">Indeed</div>
+   <div class="skill">Shine & Foundit</div><div class="skill">Fiverr & Upwork</div><div class="skill">Freelancer</div><div class="skill">RippleHire / ProcureWise / iSupplier</div>
+  </div>
+ </div>
+</section>
+<section id="clients" style="background:#eef1f6">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Client exposure</div><h2>Organizations supported</h2><p>Client names and placements as listed in my resume.</p></div>
+  <div class="clients">
+   <span class="pill">LTIMindtree</span><span class="pill">Tech Mahindra</span><span class="pill">Virtusa</span><span class="pill">Cybage</span><span class="pill">QIC</span><span class="pill">Expleo</span><span class="pill">Kanini Infotech</span><span class="pill">Yash Technologies</span><span class="pill">Perficient</span><span class="pill">Kavi Global</span><span class="pill">Numeracle</span><span class="pill">Servion</span><span class="pill">Photon</span><span class="pill">TVS Next</span><span class="pill">ClearTouch</span><span class="pill">Calibrant</span><span class="pill">VMedia</span>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap bottom-grid">
+  <div class="panel"><h3>Recognition & certifications</h3>
+   <div class="award"><div class="award-mark">🏆</div><div><strong>Best Employee of the Year 2025</strong><p style="margin:3px 0 0">Awarded for recruitment</p></div></div>
+   <ul><li>Naukri Maestro Recruiter — Naukri.com</li><li>Tech Recruitment Certified Professional — SkillPanel</li><li>Recruitment Advanced Level — HRTalky.com</li><li>Strategic HR Consulting — TheDigitalAdda</li></ul>
+  </div>
+  <div class="panel"><h3>Education & languages</h3>
+   <strong>Diploma in Mechanical Engineering</strong><p>Maruthi Polytechnic College · 2018–2021<br>Score: 82 / 100</p>
+   <h3 style="margin-top:22px">Languages</h3><p>English — Proficient<br>Tamil — Native</p>
+  </div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="kicker">Start a conversation</div>
+  <h2>Let's connect and build great teams.</h2>
+  <p>For talent acquisition opportunities, recruitment partnerships and professional conversations, feel free to reach out.</p>
+  <div class="contact-links">
+   <a href="mailto:roshan.hr555@gmail.com">✉ roshan.hr555@gmail.com</a>
+   <a href="tel:+919791696972">☎ +91 97916 96972</a>
+   <a href="https://www.linkedin.com/in/rithick-roshan-ba9136313" target="_blank" rel="noopener">in LinkedIn profile ↗</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Rithick Roshan R. All rights reserved.</span><span>Senior IT Recruiter | Team Lead · Chennai, India</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+</body></html>
